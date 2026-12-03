@@ -24,8 +24,8 @@
     "url": "https://www.honeycomb.io/blog/good-agents-need-good-managers-innovation-week"
   },
   {
-    "title": "Honeycomb Team Agents: AI SRE Done RightHoneycomb Team Agents are AI SRE coworkers that join your team proactively, not just reactively. Personal agents answer questions about production with evidence; team agents run on goals you define, checking releases, instrumentation, cost, agent quality, and resolving incidents with autonomy you match to risk.",
-    "url": "https://www.honeycomb.io/blog/honeycomb-team-agents-ai-sre-done-right"
+    "title": "Honeycomb Goal Agents: AI SRE Done RightHoneycomb Goal Agents are AI SRE coworkers that join your team proactively, not just reactively. Personal agents answer questions about production with evidence; goal agents run on goals you define, checking releases, instrumentation, cost, agent quality, and resolving incidents with autonomy you match to risk.",
+    "url": "https://www.honeycomb.io/blog/honeycomb-goal-agents-ai-sre-done-right"
   },
   {
     "title": "Our Limits Are Not Our ImaginationAI doesn't just make coding faster—used well, it can make code more rigorous than anything we wrote unassisted: property-based testing, formal verification, strict architecture checks, and more review than ever. The ceiling isn't our imagination. It's the development system we build around the agent.",
