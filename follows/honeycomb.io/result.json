@@ -1,5 +1,9 @@
 [
   {
+    "title": "I Don't Care Whose Agent You UseHoneycomb's agent hours consumption model removes the old 25-investigation cap and lets you choose: run Honeycomb's Goal Agents, bring your own agent via webhook and MCP with no agent hours involved, or mix both.",
+    "url": "https://www.honeycomb.io/blog/i-dont-care-whose-agent-you-use"
+  },
+  {
     "title": "Incident Report: Ingestion OutageOn November 25, 2026, Honeycomb's US ingestion service experienced 42 minutes of severe degradation followed by 10 minutes of complete unavailability. This report walks through the incident timeline and the remediations Honeycomb is implementing.",
     "url": "https://www.honeycomb.io/blog/incident-report-ingestion-outage"
   },
@@ -74,9 +78,5 @@
   {
     "title": "How Canvas Powers the AI Agent Development Feedback LoopAI agents need a real feedback loop, not just reactive debugging. This post walks through how Honeycomb's Canvas powers each stage—instrumenting agents with OpenTelemetry, understanding a single run, finding the problems worth fixing, shipping the fix, and proving it worked—plus tips for getting the most out of Canvas.",
     "url": "https://www.honeycomb.io/blog/how-canvas-powers-ai-agent-development-feedback-loop"
-  },
-  {
-    "title": "AI Norms \u0026 Values, Part 3 of 3: Things We Hold TrueThe final part of Honeycomb's AI Norms \u0026 Values series: the principles the company holds true about AI as a tool, ownership of work, and rising standards; how it actually uses AI day to day; usage patterns for respecting each other's time; and where it stands on AI's ethical externalities like energy use, IP, bias, and wages.",
-    "url": "https://www.honeycomb.io/blog/ai-norms-values-part-3-things-we-hold-true"
   }
 ]
