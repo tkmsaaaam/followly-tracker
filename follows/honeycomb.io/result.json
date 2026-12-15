@@ -1,5 +1,9 @@
 [
   {
+    "title": "Goal Engineering: How to Hand Honeycomb a Job it Can OwnGoal engineering is the craft of choosing the right outcome to hand a Goal Agent and describing it so the agent can own it. This guide covers what a goal is made of, which jobs are a good fit, how to write a checkable objective and criteria, how to scope a goal, and how Findings are the strongest way to steer a goal over time.",
+    "url": "https://www.honeycomb.io/blog/goal-engineering-hand-honeycomb-a-job-it-can-own"
+  },
+  {
     "title": "Building Goal Agents Live at re:InventAt AWS re:Invent, Honeycomb ran its first hands-on Goal Agents workshop. In two hours, attendees built three goals against a live demo bank, found a costly exploding tool call loop, proposed the fix as a PR, and confirmed from telemetry that it worked, cutting tool calls from 70 to 2 and cost per turn by about 80%.",
     "url": "https://www.honeycomb.io/blog/building-goal-agents-live-at-reinvent"
   },
@@ -74,9 +78,5 @@
   {
     "title": "Agents Need Context: Introducing Canvas Connectors, Fleet-wide AI Agent Visibility, and MoreCanvas agents can now read your code, incidents, runbooks and tickets, to get to the right solution, first time. Also new: AI Ecosystem and LLM cost tracking in early access, Anomaly Detection GA, and onboarding from your coding agent.",
     "url": "https://www.honeycomb.io/blog/agents-need-context-canvas-connectors-ai-agent-visibility"
-  },
-  {
-    "title": "How Adaptive Tail Sampling Works in the OpenTelemetry CollectorA technical deep dive into Honeycomb's adaptive tail sampling processor for the OpenTelemetry Collector: how decisions get made, the samplers available, how thresholds compose with the rest of a sampling pipeline, performance benchmarks, deployment limitations, and how it compares to Refinery.",
-    "url": "https://www.honeycomb.io/blog/how-adaptive-tail-sampling-works"
   }
 ]
