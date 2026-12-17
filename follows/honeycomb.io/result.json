@@ -1,5 +1,9 @@
 [
   {
+    "title": "What Is an AI SRE? A Guide to AI Agents for Site Reliability EngineeringA guide to AI SRE: what it is, how an AI SRE agent runs an incident investigation, how it differs from AIOps and from AI agent observability, and how Honeycomb Goal Agents extend the category into proactive, between-incident work.",
+    "url": "https://www.honeycomb.io/blog/what-is-an-ai-sre-guide"
+  },
+  {
     "title": "AI Is Rocket Fuel. Can You Steer? Liz Fong-Jones Looks Back on the Observability MasterclassLiz Fong-Jones, Technical fellow at Honeycomb, recently taught a six-part Observability Engineering Masterclass, which turned ideas from the second edition of Observability Engineering into live demos people could follow along with. I sat down with Liz to look back on it: what surprised her, what she hopes stuck, and what she wants to teach next.",
     "url": "https://www.honeycomb.io/blog/ai-is-rocket-fuel-can-you-steer-liz-fong-jones"
   },
@@ -74,9 +78,5 @@
   {
     "title": "Dr. Cat Hicks on the Psychology of Software TeamsDr. Cat Hicks, author of The Psychology of Software Teams and founder of Catharsis, joins Charity Majors for episode two of Leading With Observability. They talk organizational trust in AI, identity threat among developers, and how leaders can create the structure that reduces anxiety in this new era.",
     "url": "https://www.honeycomb.io/blog/cat-hicks-psychology-of-software-teams"
-  },
-  {
-    "title": "A Peek Behind Our UI RefreshSol walks through the reasoning behind a recent UI refresh: softer shadows and rounder corners, a new magma-inspired heatmap color ramp tuned for dark mode and accessibility, and small polish that makes a dense product feel calmer.",
-    "url": "https://www.honeycomb.io/blog/soft-launch-sharper-signals-ui-refresh"
   }
 ]
