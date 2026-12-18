@@ -1,5 +1,9 @@
 [
   {
+    "title": "When Does It Make Sense to Build vs. Buy?Rick Clark returns for episode four of Leading With Observability to talk through when it makes sense to build software in-house versus buy it, including his build vs buy quadrant graph.",
+    "url": "https://www.honeycomb.io/blog/rick-clark-build-vs-buy"
+  },
+  {
     "title": "What Is an AI SRE? A Guide to AI Agents for Site Reliability EngineeringA guide to AI SRE: what it is, how an AI SRE agent runs an incident investigation, how it differs from AIOps and from AI agent observability, and how Honeycomb Goal Agents extend the category into proactive, between-incident work.",
     "url": "https://www.honeycomb.io/blog/what-is-an-ai-sre-guide"
   },
@@ -74,9 +78,5 @@
   {
     "title": "How Honeycomb Private Cloud Drinks From the Fire HoseThis post walks through how the Honeycomb Private Cloud team built an automated drift report, refactored their own config to make diffing possible, and layered on an AI triage skill to keep pace with changes across the org—plus the guiding principles that made the automation trustworthy.",
     "url": "https://www.honeycomb.io/blog/how-honeycomb-private-cloud-drinks-from-the-fire-hose"
-  },
-  {
-    "title": "Dr. Cat Hicks on the Psychology of Software TeamsDr. Cat Hicks, author of The Psychology of Software Teams and founder of Catharsis, joins Charity Majors for episode two of Leading With Observability. They talk organizational trust in AI, identity threat among developers, and how leaders can create the structure that reduces anxiety in this new era.",
-    "url": "https://www.honeycomb.io/blog/cat-hicks-psychology-of-software-teams"
   }
 ]
