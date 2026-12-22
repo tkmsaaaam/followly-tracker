@@ -92,6 +92,10 @@
     "url": "https://www.kimi.ai/ja/use-cases/ai-market-research"
   },
   {
+    "title": "事業計画を作成",
+    "url": "https://www.kimi.ai/ja/use-cases/ai-business-plan-generator"
+  },
+  {
     "title": "履歴書を作成",
     "url": "https://www.kimi.ai/ja/use-cases/resume-maker"
   },
@@ -122,6 +126,10 @@
   {
     "title": "ブラウザエージェント",
     "url": "https://www.kimi.ai/ja/capabilities/browser-agent"
+  },
+  {
+    "title": "AIコーディングエージェント",
+    "url": "https://www.kimi.ai/ja/capabilities/ai-coding-agent"
   },
   {
     "title": "AI Pythonコードジェネレーター",
