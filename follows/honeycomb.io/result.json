@@ -1,5 +1,9 @@
 [
   {
+    "title": "Tracing vs. Logging for AI Workloads: Why LLM Observability Uses EachThis post covers what wide structured events, distributed traces, and metrics each contribute to debugging unpredictable LLM workloads, why preserved context and relationships matter more than the data type, and how OpenTelemetry's GenAI semantic conventions tie model, application, and infrastructure activity together.",
+    "url": "https://www.honeycomb.io/blog/why-llm-observability-uses-tracing-and-logging"
+  },
+  {
     "title": "Bring Your Own Agent: How We Build Goal Agents to Work With Your AgentGoal Agents are building blocks, not a replacement for the agent you already use. Here's how they plug into your existing workflow: watching releases, chatting across tools via MCP, and bringing in your own context for sharper Findings.",
     "url": "https://www.honeycomb.io/blog/bring-your-own-agent-goal-agents"
   },
@@ -74,9 +78,5 @@
   {
     "title": "Honeycomb Adds Another AWS Competency: Resilience TechnologyHoneycomb has achieved the Resilience Technology AWS Competency, recognizing its ability to help customers detect, investigate, and recover from failures in production systems running on AWS.",
     "url": "https://www.honeycomb.io/blog/honeycomb-aws-resilience-technology-competency"
-  },
-  {
-    "title": "OpenTelemetry Collector Configuration for LLM ObservabilityA complete, annotated OpenTelemetry Collector configuration for LLM observability: receiving traces over OTLP, normalizing OpenInference/OpenLLMetry schemas onto GenAI semantic conventions, redacting sensitive prompt and completion content, managing volume without sampling away conversations, exporting to Honeycomb, plus validation steps and a troubleshooting table.",
-    "url": "https://www.honeycomb.io/blog/otel-collector-llm-observability"
   }
 ]
